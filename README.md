@@ -9,6 +9,7 @@ My focus is **fail-closed checks**: explicit pass/fail signals, frozen baselines
 | Project | What it does |
 | --- | --- |
 | [homi-gate](https://github.com/homayoun-safarpour/homi-gate) | Checks completion, handoffs, MCP tool-access configuration, tool calls, and trajectories |
+| [agent-assurance-gates](https://github.com/homayoun-safarpour/agent-assurance-gates) | Runs 24 checks on the record of one agent run, each with a planted failure and a link to the EU AI Act article or OWASP agentic risk it relates to. Draft guidance, not legal advice |
 | [trace-gate](https://github.com/homayoun-safarpour/trace-gate) | Gates trajectory regressions against a frozen baseline and pinned rubric |
 | [judge-drift-sentinel](https://github.com/homayoun-safarpour/judge-drift-sentinel) | Tracks judge agreement with frozen human anchors across runs |
 | [agent-constraint-auditor](https://github.com/homayoun-safarpour/agent-constraint-auditor) | Audits transcripts against declared regex constraints |
